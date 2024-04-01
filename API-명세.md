@@ -1,8 +1,10 @@
 ## 유저 대기열 토큰 발급 API
-### path
-`GET` /auth/token
 
-### response
+### Path
+
+**GET** `/auth/token`
+
+### Response
 ```json
 {
   "token" : "qwekjsdopfijsdfpaos..."
@@ -11,15 +13,16 @@
 
 ## 예약 가능 날짜 조회 API
 
-### path
-`GET` /concerts/available-dates
+### Path
 
-### Headers
+**GET** `/concerts/available-dates`
+
+### Header
 ```
 Authorization: Bearer <token>
 ```
 
-### response
+### Response
 ```json
 [
   {
@@ -36,7 +39,7 @@ Authorization: Bearer <token>
 ## 예약 가능한 날짜의 좌석 조회 API
 
 ### path
-`GET` /concerts/{concertId}/available-seats
+**GET** `/concerts/{concertId}/available-seats`
 
 ### Headers
 ```
@@ -60,3 +63,11 @@ Authorization: Bearer <token>
   }
 ]
 ```
+
+## 좌석 예약 API
+
+## 잔액 조회 API
+
+## 잔액 충전 API
+
+## 결제 API
