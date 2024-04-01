@@ -1,4 +1,4 @@
-## 유저 대기열 토큰 발급 API
+## 1️⃣ 유저 대기열 토큰 발급 API
 
 ### Path
 
@@ -11,7 +11,9 @@
 }
 ```
 
-## 예약 가능 날짜 조회 API
+<br>
+
+## 2️⃣ 예약 가능 날짜 조회 API
 
 ### Path
 
@@ -36,7 +38,9 @@ Authorization: Bearer <token>
 ]
 ```
 
-## 예약 가능한 날짜의 좌석 조회 API
+<br>
+
+## 3️⃣ 예약 가능한 날짜의 좌석 조회 API
 
 ### path
 **GET** `/concerts/{concertId}/available-seats`
@@ -64,10 +68,82 @@ Authorization: Bearer <token>
 ]
 ```
 
-## 좌석 예약 API
+<br>
 
-## 잔액 조회 API
+## 4️⃣ 좌석 예약 API
 
-## 잔액 충전 API
+### Path
+**POST** `/concerts/{concertId}/seats/{seatId}`
 
-## 결제 API
+### Headers
+```
+Authorization: Bearer <token>
+```
+
+### Respone
+```json
+{
+  "200 OK"
+}
+```
+
+<br>
+
+## 5️⃣ 잔액 조회 API
+
+### Path
+**GET** `/payment/balance?userId=1`
+
+### Respone
+```json
+{
+  "amount" : "10000"
+}
+```
+
+<br>
+
+## 6️⃣ 잔액 충전 API
+
+### Path
+**POST** `/payment/balance`
+
+### Request
+```json
+{
+  "userId" : "1",
+  "amount" : "10000"
+}
+```
+
+### Respone
+```json
+{
+  "200 OK"
+}
+```
+
+## 7️⃣ 결제 API
+
+### Path
+**POST** `/payment`
+
+### Headers
+```
+Authorization: Bearer <token>
+```
+
+### Request
+```json
+{
+  "concertId" : "1",
+  "seatId" : "1"
+}
+```
+
+### Respone
+```json
+{
+  "200 OK"
+}
+```
