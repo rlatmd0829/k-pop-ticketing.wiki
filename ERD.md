@@ -1,4 +1,4 @@
-### k-pop-ticketing ERD 설계
+### ERD 설계
 
-![image](https://github.com/rlatmd0829/k-pop-ticketing/assets/70622731/71b50ce2-0571-4593-9d9f-aaf346040f18)
+<img width="1210" alt="image" src="https://github.com/rlatmd0829/k-pop-ticketing/assets/70622731/d95b9f9a-58a8-4829-9851-47bb74208143">
 
