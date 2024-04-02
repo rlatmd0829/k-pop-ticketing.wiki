@@ -17,7 +17,7 @@
 
 ### Path
 
-**GET** `/api/v1/concerts/{concertId}/dates`
+**GET** `/api/v1/concerts/{concertId}/shows`
 
 ### Header
 ```
@@ -28,11 +28,11 @@ Authorization: Bearer <token>
 ```json
 [
   {
-    "concertId" : "1",
+    "showId" : "1",
     "date" : "2024-04-10"
   },
   {
-    "concertId" : "2",
+    "showId" : "2",
     "date" : "2024-04-14"
   }
 ]
@@ -43,7 +43,7 @@ Authorization: Bearer <token>
 ## 3️⃣ 예약 가능한 날짜의 좌석 조회 API
 
 ### path
-**GET** `/api/v1/concerts/{concertId}/dates/{dateId}/seats`
+**GET** `/api/v1/concerts/{concertId}/shows/{showId}/seats`
 
 ### Headers
 ```
@@ -73,7 +73,7 @@ Authorization: Bearer <token>
 ## 4️⃣ 좌석 예약 API
 
 ### Path
-**POST** `/api/v1/concerts/{concertId}/dates/{dateId}/seats/{seatId}`
+**POST** `/api/v1/concerts/{concertId}/shows/{showId}/seats/{seatId}`
 
 ### Headers
 ```
