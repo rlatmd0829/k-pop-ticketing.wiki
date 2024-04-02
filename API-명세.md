@@ -2,7 +2,7 @@
 
 ### Path
 
-**GET** `/auth/token`
+**POST** `/api/v1/auth/token`
 
 ### Response
 ```json
@@ -17,7 +17,7 @@
 
 ### Path
 
-**GET** `/concerts/available-dates`
+**GET** `/api/v1/concerts/{concertId}/dates`
 
 ### Header
 ```
@@ -43,7 +43,7 @@ Authorization: Bearer <token>
 ## 3️⃣ 예약 가능한 날짜의 좌석 조회 API
 
 ### path
-**GET** `/concerts/{concertId}/available-seats`
+**GET** `/api/v1/concerts/{concertId}/dates/{dateId}/seats`
 
 ### Headers
 ```
@@ -73,7 +73,7 @@ Authorization: Bearer <token>
 ## 4️⃣ 좌석 예약 API
 
 ### Path
-**POST** `/concerts/{concertId}/seats/{seatId}`
+**POST** `/api/v1/concerts/{concertId}/dates/{dateId}/seats/{seatId}`
 
 ### Headers
 ```
@@ -92,7 +92,7 @@ Authorization: Bearer <token>
 ## 5️⃣ 잔액 조회 API
 
 ### Path
-**GET** `/users/{userId}/balance`
+**GET** `/api/v1/users/{userId}/balance`
 
 ### Respone
 ```json
@@ -106,7 +106,7 @@ Authorization: Bearer <token>
 ## 6️⃣ 잔액 충전 API
 
 ### Path
-**POST** `/users/{userId}/balance`
+**POST** `/api/v1/users/{userId}/balance`
 
 ### Request
 ```json
@@ -126,7 +126,7 @@ Authorization: Bearer <token>
 ## 7️⃣ 결제 API
 
 ### Path
-**POST** `/users/{userId}/payments`
+**POST** `/api/v1/users/{userId}/payments`
 
 ### Headers
 ```
