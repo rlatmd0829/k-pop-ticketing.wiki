@@ -126,7 +126,7 @@ Authorization: Bearer <token>
 ## 7️⃣ 결제 API
 
 ### Path
-**POST** `/users/{userId}/payment`
+**POST** `/users/{userId}/payments`
 
 ### Headers
 ```
