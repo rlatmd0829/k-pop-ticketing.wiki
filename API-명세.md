@@ -92,7 +92,7 @@ Authorization: Bearer <token>
 ## 5️⃣ 잔액 조회 API
 
 ### Path
-**GET** `/payment/balance?userId=1`
+**GET** `/users/{userId}/balance`
 
 ### Respone
 ```json
@@ -106,7 +106,7 @@ Authorization: Bearer <token>
 ## 6️⃣ 잔액 충전 API
 
 ### Path
-**POST** `/payment/balance`
+**POST** `/users/{userId}/balance`
 
 ### Request
 ```json
@@ -126,7 +126,7 @@ Authorization: Bearer <token>
 ## 7️⃣ 결제 API
 
 ### Path
-**POST** `/payment`
+**POST** `/users/{userId}/payment`
 
 ### Headers
 ```
