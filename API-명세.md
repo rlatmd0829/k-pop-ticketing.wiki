@@ -1,4 +1,4 @@
-## 1️⃣ 유저 대기열 토큰 발급 API
+## 유저 대기열 토큰 발급 API
 
 ### Path
 
@@ -13,7 +13,7 @@
 
 <br>
 
-## 2️⃣ 예약 가능 날짜 조회 API
+## 예약 가능 날짜 조회 API
 
 ### Path
 
@@ -40,10 +40,10 @@ Authorization: Bearer <token>
 
 <br>
 
-## 3️⃣ 예약 가능한 날짜의 좌석 조회 API
+## 예약 가능한 좌석 조회 API
 
 ### path
-**GET** `/api/v1/concerts/{concertId}/shows/{showId}/seats`
+**GET** `/api/v1/shows/{showId}/seats`
 
 ### Headers
 ```
@@ -70,7 +70,7 @@ Authorization: Bearer <token>
 
 <br>
 
-## 4️⃣ 좌석 예약 API
+## 좌석 예약 API
 
 ### Path
 **POST** `/api/v1/concerts/{concertId}/shows/{showId}/seats/{seatId}`
@@ -89,7 +89,7 @@ Authorization: Bearer <token>
 
 <br>
 
-## 5️⃣ 잔액 조회 API
+## 잔액 조회 API
 
 ### Path
 **GET** `/api/v1/users/{userId}/balance`
@@ -103,7 +103,7 @@ Authorization: Bearer <token>
 
 <br>
 
-## 6️⃣ 잔액 충전 API
+## 잔액 충전 API
 
 ### Path
 **POST** `/api/v1/users/{userId}/balance`
@@ -123,7 +123,7 @@ Authorization: Bearer <token>
 }
 ```
 
-## 7️⃣ 결제 API
+## 결제 API
 
 ### Path
 **POST** `/api/v1/users/{userId}/payments`
