@@ -2,7 +2,7 @@
 
 ### Path
 
-**POST** `/api/v1/auth/token`
+**POST** `/api/v1/users/{userId}/token`
 
 ### Response
 ```json
@@ -73,7 +73,7 @@ Authorization: Bearer <token>
 ## 좌석 예약 API
 
 ### Path
-**POST** `/api/v1/concerts/{concertId}/shows/{showId}/seats/{seatId}`
+**POST** `/api/v1/seats/{seatId}`
 
 ### Headers
 ```
