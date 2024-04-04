@@ -73,7 +73,7 @@ Authorization: Bearer <token>
 ## 좌석 예약 API
 
 ### Path
-**POST** `/api/v1/seats/{seatId}`
+**POST** `/api/v1/shows/{showId}/seats/{seatId}`
 
 ### Headers
 ```
