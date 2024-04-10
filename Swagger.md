@@ -1,1 +1,3 @@
-![image](https://github.com/rlatmd0829/k-pop-ticketing/assets/70622731/adc33ae1-e1f0-4a0a-8d5c-fd3efd9c85cb)
+
+![image](https://github.com/rlatmd0829/k-pop-ticketing/assets/70622731/9755c95e-cead-4215-8a14-b8a232c3b2bd)
+
